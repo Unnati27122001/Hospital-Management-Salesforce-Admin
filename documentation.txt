@@ -1,0 +1,74 @@
+Hospital Management System (Salesforce Admin Project)
+Project Overview
+
+This project is a Hospital Management System built on Salesforce. It helps manage patients, doctors, appointments, and medical records in one place.
+Features
+Patient Management
+Doctor Management
+Appointment Scheduling
+Medical Records Management
+Auto Number Records
+Lookup Relationships
+Custom Tabs and App
+Page Layout Customization
+Validation Rules (if used)
+
+Objects Used
+1. Patient
+Patient Name
+Date of Birth
+Phone
+Email
+Gender
+Address
+Insurance Provider
+Insurance Policy Number
+Medical Record Number
+
+2. Doctor
+Doctor Name
+Email
+Phone
+Specialization
+Consultation Fee
+Availability Status
+
+3. Appointment
+Appointment Date
+Appointment Time
+Patient
+Doctor
+Appointment Type
+Status
+Reason for Visit
+Follow-Up Required
+
+4. Medical Record
+Medical Record Number
+Patient
+Doctor
+Appointment
+Medical Notes
+Prescription
+Follow-Up Date
+
+Relationships
+One Patient → Many Appointments
+One Doctor → Many Appointments
+One Appointment → One Medical Record
+
+Salesforce Features Used
+Custom Objects
+Custom Fields
+Lookup Relationships
+Auto Number
+Picklists
+Page Layouts
+Lightning App
+Tabs
+
+Sample Data
+Patient: Moksh
+Doctor: Dr. Harshawardhan Choudhari
+Appointment: APPT-0001
+Medical Record: MR-0001
